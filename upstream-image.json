@@ -1,6 +1,6 @@
 {
   "image": "maximhq/bifrost:latest",
-  "digest": "sha256:0aabbad1f76822d03071470fc1fdd05957392f5568080b74410f5a852123afc5",
-  "detected_at": "2026-12-03T07:42:28+00:00",
+  "digest": "sha256:39bd5dd8eb9c827e23521d8814b7b620e68b6a85e5ba6c6f49f59180893870f5",
+  "detected_at": "2026-12-09T11:37:49+00:00",
   "upstream": "https://github.com/maximhq/bifrost"
 }
